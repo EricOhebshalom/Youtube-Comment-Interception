@@ -3,7 +3,7 @@ This project intercepts a youtube comment and replaces it with "Haha. No comment
 
 To use this, Make sure that your phone and computer are on the same wifi network. 
 
-Then make the proxy server the IP address of your computer and port 8080. 
+Then on your phone's wifi settings make the proxy server the IP address of your computer and port 8080. 
 
 Then open a terminal in the folder downloaded and run the command _mitmdump -s yt_notify.py_
 
